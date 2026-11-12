@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The page's code now lives in app.js, so the browser refuses any code sneaked into the page.
 - **12 Nov 2026:** The help text under Copy bug report is shorter.
 - **12 Nov 2026:** The Discord tab has shorter help text.
-- **12 Nov 2026:** The Discord tab has fewer steps. Header picture and ping moved into More options, and the webhook help links to Discord's own guide.
 
 Every change is in the [Changelog](Changelog).
 
