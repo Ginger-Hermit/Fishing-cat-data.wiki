@@ -28,7 +28,7 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 
 ## Where things stand
 **Next**
-- **Bills slow on Gemini** (80s+ for 2 photos, 12 Nov, not the page). Waiting for a finished Copy bug report to see tokens and thinking time. Idea: Gemini `thinkingLevel` "minimal" with fallback to "low", plus JSON-only output.
+- **Bills slow on Gemini = Google overload** (12 Nov: 503 "high demand" after 54s on gemini-3.8-flash). Built: 3 tries, and the 2nd and 3rd switch to gemini-3.7-flash then gemini-3.6-flash. Not tested with real Gemini. If it still fails often, consider making 3.7 the default.
 - **Post to Discord (approved 12 Nov, not built).** First check that Discord takes a file from a web page (CORS), else post the message only. Settings box "Discord webhook link" + Test (stored in browser as `fcd_hook`, shown and deletable in Privacy, scrubbed from Log and bug report, only `https://discord.com/api/webhooks/...`). After a clan read: **Post to Discord** (preview: clan, date, top 3 gained, total, new players; built by the page, no AI; message plus .xlsx; on tap only; never on Bills) and **Copy message**. Needs `https://discord.com` in `_headers`, a Stay safe line, "nothing leaves your PC" wording updated. Never ask for the webhook link.
 - Ginger: one real run of each tab on the live site, then a screenshot.
 - Offered, not approved: one AI request per clan run (saves ~20s on Gemini); PDF-bill and compare-with-last-bill ideas; preview tabs for Leaderboard and Points history.
@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** When Google says gemini-3.8-flash is overloaded, the retries now use older Gemini models, which are usually less busy.
 - **12 Nov 2026:** When Google (or another AI company) says it is busy, the page waits a few seconds and tries again, up to 3 times, instead of failing at once.
 - **12 Nov 2026:** Bill reads to Google Gemini now have a size cap and ask for JSON only, so a stuck reply can't run for minutes.
-- **12 Nov 2026:** The Log now catches and shows page errors, blocked requests, failed loads and browser warnings, with errors in red.
 
 Every change is in the [Changelog](Changelog).
 
