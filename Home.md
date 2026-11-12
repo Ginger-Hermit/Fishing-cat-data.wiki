@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** When Google's free daily limit for a model is used up, the page switches to a backup model, or says plainly when it resets.
 - **12 Nov 2026:** After a problem, one tap opens a GitHub issue with the report already filled in.
 - **12 Nov 2026:** The busy-AI backups are now gemini-3.7-flash then gemini-3.5-flash-lite, and a backup that no longer exists is skipped.
-- **12 Nov 2026:** When Google says gemini-3.8-flash is overloaded, the retries now use older Gemini models, which are usually less busy.
 
 Every change is in the [Changelog](Changelog).
 
