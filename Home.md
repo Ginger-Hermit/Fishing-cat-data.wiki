@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** After a backup model answers, the next steps start on it for 10 minutes instead of waiting on the busy one again.
 - **12 Nov 2026:** Optional Discord link in Settings. After a clan read, Post to Discord sends a short summary and the sheet. Copy message copies the summary.
 - **12 Nov 2026:** If Google is slow, the page tries a backup model after 75s instead of waiting 3 minutes.
-- **12 Nov 2026:** The Points history tab shows its title and how-to-read box in full instead of cutting them off.
 
 Every change is in the [Changelog](Changelog).
 
