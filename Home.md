@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Bills tab now takes PDF bills as well as photos.
 - **12 Nov 2026:** The clan preview is now titled Roblox clan preview.
 - **12 Nov 2026:** Privacy text now says past runs are saved with the last sheet.
-- **12 Nov 2026:** Test read now shows the Check your list table, not just three names.
 
 Every change is in the [Changelog](Changelog).
 
