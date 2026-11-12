@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Pick Ping @here or Ping @everyone on the Discord tab; the default pings nobody.
+- **12 Nov 2026:** The Discord message has headers and lists each person's old points, new points and difference.
 - **12 Nov 2026:** The written breakdown in the Discord post now uses short bullet points under each tab name.
-- **12 Nov 2026:** The Discord message now reads the whole Excel file and explains Clan Members, Leaderboard and Points history in plain sentences.
-- **12 Nov 2026:** The Discord message now shows average points, up, down, same and new counts, top gains, biggest drops and new members.
 
 Every change is in the [Changelog](Changelog).
 
