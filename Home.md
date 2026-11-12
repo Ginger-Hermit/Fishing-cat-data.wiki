@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Untick Attach the Excel file to post without the download; the message is shorter when a picture goes with it.
 - **12 Nov 2026:** After you pick a header picture, a small preview and 'Picture saved' stay in the Discord box.
 - **12 Nov 2026:** The Discord box has its own Post to Discord button.
-- **12 Nov 2026:** The video tip reads naturally.
 
 Every change is in the [Changelog](Changelog).
 
