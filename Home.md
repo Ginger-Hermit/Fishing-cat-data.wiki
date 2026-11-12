@@ -46,9 +46,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Log and bug report now record timings, sizes, AI token counts and error details so slow or failed runs can be diagnosed.
 - **12 Nov 2026:** The bills Excel file now opens on a Summary that a new person can follow.
 - **12 Nov 2026:** The tick lists on Stay safe and Privacy now read as normal sentences.
-- **12 Nov 2026:** Stay safe now says plainly what happens to your pictures and key, and the Bills tab has a Test button like the clan tab.
 
 Every change is in the [Changelog](Changelog).
 
