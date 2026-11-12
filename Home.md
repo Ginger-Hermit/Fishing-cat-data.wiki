@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Discord tab has bigger buttons and choices, Choose files and Choose picture buttons, and Clear, Remove and Forget link show when there is something to clear.
 - **12 Nov 2026:** The Log and Copy bug report box now also shows at the bottom of the Discord tab.
 - **12 Nov 2026:** One file box takes your Excel sheet and/or photo; fewer buttons; a wrong file gives a plain message.
-- **12 Nov 2026:** Home now explains what Fishing Cat Data is, what it can do and what it can't.
 
 Every change is in the [Changelog](Changelog).
 
