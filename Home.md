@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The section bars now fade from colour to calm.
 - **12 Nov 2026:** Each closed section has its own colour stripe.
 - **12 Nov 2026:** The closed sections now look like clear buttons.
-- **12 Nov 2026:** A short note tells people where Discord, last sheet and the Log are.
 
 Every change is in the [Changelog](Changelog).
 
