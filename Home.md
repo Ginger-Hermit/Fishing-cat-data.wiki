@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Test read now shows the Check your list table, not just three names.
 - **12 Nov 2026:** A video that scrolls the member list now keeps the pictures where the list moved.
 - **12 Nov 2026:** The Check your list preview now treats a misread name as the same player, and says who is missing.
-- **12 Nov 2026:** A quick scroll through the member list no longer skips members.
 
 Every change is in the [Changelog](Changelog).
 
