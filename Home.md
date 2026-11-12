@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Stay safe page is one short box plus one More detail box.
 - **12 Nov 2026:** The GitHub tab shows a small preview card for each link.
 - **12 Nov 2026:** The Stay safe page is easier to follow.
-- **12 Nov 2026:** The Read the guide button is on the GitHub tab.
 
 Every change is in the [Changelog](Changelog).
 
