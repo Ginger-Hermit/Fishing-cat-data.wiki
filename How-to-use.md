@@ -5,3 +5,13 @@
 3. Drop in screenshots of the member list, or a video of you scrolling it (use your device's own screen recorder).
 4. Optional: choose last time's sheet to compare.
 5. Tap **Make my sheet**. After about 20 seconds an Excel file downloads.
+
+What it looks like (sample data, not real people):
+
+![The home page on a phone](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/home.png)
+
+![Check your list: fix any cell before you download](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/clan-table.png)
+
+![The Excel file you get](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/clan-excel.png)
+
+![Bills: check your charges](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/bills-table.png)
