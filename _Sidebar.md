@@ -4,7 +4,7 @@
 - [Status](Status)
 - [Changelog](Changelog)
 
-**Using it**
+**[Using it](Using-it)**
 
 - [How to use it](How-to-use)
 - [What you get](What-you-get)
@@ -15,7 +15,7 @@
 - [FAQ](FAQ)
 - [Licence](Licence)
 
-**Developers**
+**[Developers](Developers)**
 
 - [For developers](For-developers)
 - [Read the code](Read-the-code)
