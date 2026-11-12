@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The clan tab is shorter: key, last sheet, Discord and Log are tucked into closed sections.
 - **12 Nov 2026:** The buttons under the table no longer run off the page.
 - **12 Nov 2026:** The sheet you just made becomes your last sheet, so you don't pick it again.
-- **12 Nov 2026:** If the AI can't tell the game, the page uses the last game it recognised instead of 'Game'.
 
 Every change is in the [Changelog](Changelog).
 
