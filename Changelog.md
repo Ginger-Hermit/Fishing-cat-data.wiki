@@ -2,16 +2,27 @@
 
 Newest first. The page itself shows only the newest 5.
 
+## Bug report button by the stills
+
+12 Nov 2026 (23:48 UTC) · Changed
+
+The developer stills now have their own Copy bug report button.
+
+> [!NOTE]
+> **What you'll see:** Developer stills, below the Log
+
+- Added a Copy bug report button under the stills heading.
+
 ## Warns about reused videos
 
-12 Nov 2026 (23:47 UTC) · New
+12 Nov 2026 (23:47 UTC) · New · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/b71dfc7)
 
 Picking a video you already turned into a sheet shows 'Already used' with the date.
 
 > [!TIP]
 > **What you'll see:** Clan tab, after picking a video
 
-- Remembers used videos (name, size, date only) on this device.
+- Remembers used videos (name, size, date only) on this device. [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/501f309386921fc667536f6a13f399cfe6ffa569)
 
 ## Developer update line
 
