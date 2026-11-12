@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Bills Summary tab columns are wide enough to read again.
 - **12 Nov 2026:** Bills where the AI wrote the price rate (c/unit, c/day) as the unit now still turn into kWh instead of being flagged.
 - **12 Nov 2026:** When Google's free daily limit for a model is used up, the page switches to a backup model, or says plainly when it resets.
-- **12 Nov 2026:** After a problem, one tap opens a GitHub issue with the report already filled in.
 
 Every change is in the [Changelog](Changelog).
 
