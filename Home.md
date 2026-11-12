@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** A player or bill name can no longer turn into a fake link or break the Discord message.
 - **12 Nov 2026:** The Discord ping choice no longer has @here or @everyone, so the whole channel can't be pinged by mistake. Role pings stay.
 - **12 Nov 2026:** Four Discord problems are fixed: the ping everyone choice is no longer remembered, a double tap can't post twice, a failed second message tells you the picture went but the breakdown did not (and retries once if Discord says slow down), and huge Excel files are refused.
-- **12 Nov 2026:** The picture comes first, right under the heading, and the written breakdown follows as a second message with less empty space.
 
 Every change is in the [Changelog](Changelog).
 
