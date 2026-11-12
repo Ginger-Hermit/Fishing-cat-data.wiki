@@ -2,9 +2,31 @@
 
 Newest first. The page itself shows only the newest 5.
 
+## Test read takes the whole video
+
+12 Nov 2026 (23:38 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/929fa05)
+
+Test read on a video now reads every still, not just the first, so scrolled members are not lost.
+
+> [!NOTE]
+> **What you'll see:** Clan tab, Test read
+
+- Test read sends all stills of a video.
+
+## Video reads the whole list
+
+12 Nov 2026 (23:37 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/c02983b)
+
+A short scrolling video no longer stops at the first rows.
+
+> [!NOTE]
+> **What you'll see:** Clan tab, video
+
+- The AI is told to read every picture to the last one.
+
 ## Misread names keep the earlier spelling
 
-12 Nov 2026 (23:23 UTC) · Changed
+12 Nov 2026 (23:23 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/f7d2c5c)
 
 If the AI misreads a name (like l for 1), the sheet keeps the spelling from earlier runs
 

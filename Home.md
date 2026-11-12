@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Test read on a video now reads every still, not just the first, so scrolled members are not lost.
+- **12 Nov 2026:** A short scrolling video no longer stops at the first rows.
 - **12 Nov 2026:** If the AI misreads a name (like l for 1), the sheet keeps the spelling from earlier runs
-- **12 Nov 2026:** Quick scroll videos no longer drop the bottom of the list
-- **12 Nov 2026:** Points written like 1.234.567 or 1 234 now read as numbers instead of blank.
 
 Every change is in the [Changelog](Changelog).
 
