@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** If the AI reads a name with one wrong letter, the player is no longer split in two.
 - **12 Nov 2026:** The clan tab now says how long to record.
 - **12 Nov 2026:** The two history tabs now look like the main sheet and explain themselves at the top.
-- **12 Nov 2026:** The clan sheet opens on Clan Members again, and history now starts from your earlier sheet.
 
 Every change is in the [Changelog](Changelog).
 
