@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Discord tab has shorter help text.
 - **12 Nov 2026:** The Discord tab has fewer steps. Header picture and ping moved into More options, and the webhook help links to Discord's own guide.
 - **12 Nov 2026:** If the AI reply stops halfway, the complete charges are kept instead of losing the whole bill run.
-- **12 Nov 2026:** The Discord link is now step 1 and its messages show right under the box. The webhook help folds away once a link is saved.
 
 Every change is in the [Changelog](Changelog).
 
