@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The 'Your key is safe here' note sits under the key box, not in the middle of the page.
 - **12 Nov 2026:** The gold, silver and bronze ranks and the Owner and Coach colours are back in the sheet.
 - **12 Nov 2026:** The sheet and preview only use colour for up, down, left the clan and check this.
-- **12 Nov 2026:** After a read there are fewer lines of small print above the preview.
 
 Every change is in the [Changelog](Changelog).
 
