@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** One file box takes your Excel sheet and/or photo; fewer buttons; a wrong file gives a plain message.
 - **12 Nov 2026:** Home now explains what Fishing Cat Data is, what it can do and what it can't.
 - **12 Nov 2026:** The clan and Bills tabs start with a short paragraph about what the page does, and the tip sits above the AI key box.
-- **12 Nov 2026:** The Discord tab is now three steps: pick what to post, optional header picture, one Post button.
 
 Every change is in the [Changelog](Changelog).
 
