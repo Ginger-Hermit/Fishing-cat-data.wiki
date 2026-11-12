@@ -3,6 +3,7 @@
 The rules the AI follows on every change.
 
 Read this and the status at the start of every chat. Never ask Ginger for a handoff.
+Also at the start: `tail -3 developer/LIVE_CHECK_LOG.md` and the latest GitHub Actions results on `main` (Check, CodeQL). Mention a problem in one line; say nothing if all is fine. Ginger doesn't read email.
 
 
 Web page: reads Roblox clan screenshots or video (any Roblox game) with an AI and makes an Excel sheet. Bills tab: photos of household bills become a sheet. Live: fishing-cat-data.pages.dev. Pushing to `main` deploys in about a minute.
