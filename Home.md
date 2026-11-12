@@ -46,9 +46,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The tick lists on Stay safe and Privacy now read as normal sentences.
 - **12 Nov 2026:** Stay safe now says plainly what happens to your pictures and key, and the Bills tab has a Test button like the clan tab.
 - **12 Nov 2026:** The Home page no longer repeats the footer, the section arrows match the page and the tab row stays on one line.
-- **12 Nov 2026:** The bills sheet shows fewer columns and plainer words, and the numbered steps on Home no longer break into columns.
 
 Every change is in the [Changelog](Changelog).
 
