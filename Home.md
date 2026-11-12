@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The developer bar at the top is easier to read and shows more.
 - **12 Nov 2026:** The developer line at the top is easier to read, with a Get button when a new version is live.
 - **12 Nov 2026:** Names the AI isn't sure about show orange in the table so you can check them.
-- **12 Nov 2026:** The AI is told to copy names letter by letter: 1 vs l, and underscores not dots.
 
 Every change is in the [Changelog](Changelog).
 
