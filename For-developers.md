@@ -7,7 +7,7 @@
 - Every push to `main` publishes automatically after about a minute.
 - [developer/HOW_TO_BE_LAZY_WITH_CLAUDE.md](How-to-be-lazy-with-Claude): a copyable guide to getting Claude to do almost everything when you make an app on GitHub, including the manual setup steps, costs and Free vs Pro.
 - [developer/THE_LAZY_WAY.md](The-lazy-way): how a non-coder got Claude to build all of this, the lazy way, including what went wrong.
-- [developer/GINGERS_PROMPTS.md](Gingers-prompts): the real prompts the owner used, how often she repeated them, and what each caused.
+- [developer/GINGERS_PROMPTS.md](Gingers-prompts): the real prompts the owner used, how often they repeated them, and what each caused.
 - [developer/HOW_IT_WAS_BUILT.md](How-it-was-built): how the whole page was built, step by step, in plain words.
 - [developer/STRESS_TEST_LOG.md](Stress-test-log): how the page was stress tested and broken on purpose, what was found, and lessons for future projects.
 - `node tests/rows.test.js` and `node tests/bills.test.js` check how AI replies are read. `node tests/fuzz.js` throws thousands of scrambled replies at the same code. Full history of changes: [CHANGELOG.md](Changelog).
