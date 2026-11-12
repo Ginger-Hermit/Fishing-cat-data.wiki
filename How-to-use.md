@@ -14,4 +14,6 @@ What it looks like (sample data, not real people):
 
 ![The Excel file you get](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/clan-excel.png)
 
+![The Leaderboard tab you get](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/clan-leaderboard.png)
+
 ![Bills: check your charges](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/bills-table.png)
