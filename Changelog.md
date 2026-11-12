@@ -2,16 +2,27 @@
 
 Newest first. The page itself shows only the newest 5.
 
+## Better name reading
+
+12 Nov 2026 (23:49 UTC) · Changed
+
+The AI is told to copy names letter by letter: 1 vs l, and underscores not dots.
+
+> [!NOTE]
+> **What you'll see:** Clan sheet usernames
+
+- Stricter username rule in the AI instructions.
+
 ## Bug report button by the stills
 
-12 Nov 2026 (23:48 UTC) · Changed
+12 Nov 2026 (23:48 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/6e06b83)
 
 The developer stills now have their own Copy bug report button.
 
 > [!NOTE]
 > **What you'll see:** Developer stills, below the Log
 
-- Added a Copy bug report button under the stills heading.
+- Added a Copy bug report button under the stills heading. [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/18ced806a939df75299c1df84910a6b30e33e096)
 
 ## Warns about reused videos
 
