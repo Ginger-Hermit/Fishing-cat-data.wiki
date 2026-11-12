@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Home page now has a shortened copy of the README: how to use it, what you get, safety and limits.
 - **12 Nov 2026:** The bills Excel file now has colours and explains itself at the top of both tabs.
 - **12 Nov 2026:** The Home page now explains the page in plain words for people who have never seen it.
-- **12 Nov 2026:** The Bills tab now takes PDF bills as well as photos.
 
 Every change is in the [Changelog](Changelog).
 
