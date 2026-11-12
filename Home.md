@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The tip about More options, Log and the Discord tab is now a coloured note at the top.
 - **12 Nov 2026:** Same gap above every bar on the clan tab; the hint no longer points to Discord under an arrow.
 - **12 Nov 2026:** Posting to Discord now lives in its own Discord tab, so the sheet tabs are less crowded.
-- **12 Nov 2026:** Took out the two headings added last update; they ended up in the wrong place.
 
 Every change is in the [Changelog](Changelog).
 
