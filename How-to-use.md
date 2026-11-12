@@ -1,0 +1,7 @@
+# How to use it
+
+1. Paste your own AI key. Google Gemini is picked first and has a free key: tap **How to get a free key**. The free key has a daily limit. Anthropic also works; OpenAI is untested.
+2. Nothing to pick. The AI works out the game and clan itself.
+3. Drop in screenshots of the member list, or a video of you scrolling it (use your device's own screen recorder).
+4. Optional: choose last time's sheet to compare.
+5. Tap **Make my sheet**. After about 20 seconds an Excel file downloads.

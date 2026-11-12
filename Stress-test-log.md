@@ -4,7 +4,7 @@
 Page versions covered: `2026-11-11-ag` to `2026-11-11-ak`.
 
 This is the long version, for developers and for future projects.
-The short version for users is in [CHANGELOG.md](../CHANGELOG.md).
+The short version for users is in [CHANGELOG.md](https://github.com/Ginger-Hermit/Fishing-cat-data/blob/main/../CHANGELOG.md).
 
 ## 1. The short story
 
