@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Gemini now uses light thinking for every read, not just the first step.
 - **12 Nov 2026:** The two text tabs now match the rest of the sheet.
 - **12 Nov 2026:** If the AI reads a name with one wrong letter, the player is no longer split in two.
-- **12 Nov 2026:** The clan tab now says how long to record.
 
 Every change is in the [Changelog](Changelog).
 
