@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Check your list preview now treats a misread name as the same player, and says who is missing.
 - **12 Nov 2026:** A quick scroll through the member list no longer skips members.
 - **12 Nov 2026:** Gemini now uses light thinking for every read, not just the first step.
-- **12 Nov 2026:** The two text tabs now match the rest of the sheet.
 
 Every change is in the [Changelog](Changelog).
 
