@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The picture comes first, right under the heading, and the written breakdown follows as a second message with less empty space.
 - **12 Nov 2026:** On the Discord tab you can pick Ping a role, paste your own role ID, and posts ping only that role.
 - **12 Nov 2026:** Who went up shows green and who went down shows red in the Discord post.
-- **12 Nov 2026:** Pick Ping @here or Ping @everyone on the Discord tab; the default pings nobody.
 
 Every change is in the [Changelog](Changelog).
 
