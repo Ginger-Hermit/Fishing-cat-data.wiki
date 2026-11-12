@@ -1,15 +1,19 @@
 # Read the code (quick guide)
 
-**TL;DR:** the whole page is one file, `index.html`. Search it for a word you see on screen. That's it.
+**TL;DR:** the page is three files: `index.html` (words on screen), `app.js` (code), `style.css` (look). Search them for a word you see on screen. That's it.
 
 ### 1. What's in the repo (30 seconds)
 
 | File | What it is | Open it? |
 |---|---|---|
-| `index.html` | The whole page | Yes |
+| `index.html` | The page's words and layout | Yes |
+| `app.js` | All the page's code | Yes |
+| `style.css` | Colours, sizes, spacing | Yes |
 | `README.md` | This guide | You're here |
 | `STATUS.md` | What's done, what's next | Yes |
 | `tests/check.py` | Auto check, runs on every push | No |
+| `tests/a11y.test.js`, `tools/attack.py` | Readability and break tests, run on every push | No |
+| `developer/BUG_LOG.md`, `developer/LIVE_CHECK_LOG.md` | Bugs fixed; weekly live-site checks | Yes |
 | `_headers` | Browser lock (who the page may talk to) | No |
 | `exceljs.bare.min.js` | Excel maker, unreadable on purpose | Never |
 | `CLAUDE.md`, `version.txt` | Rules for the AI, version number | No |
@@ -23,7 +27,7 @@
 5. `parseRows`: turns the reply into a list
 6. `buildWorkbook`: makes the Excel file
 
-Search `index.html` for any of these names to jump straight there.
+Search `app.js` for any of these names to jump straight there.
 
 ### 3. Read one line (1 minute)
 

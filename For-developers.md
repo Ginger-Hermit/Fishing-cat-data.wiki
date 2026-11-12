@@ -1,8 +1,8 @@
 # For developers
 
-- Plain static site: `index.html` (all the page's code) and `exceljs.bare.min.js` ([ExcelJS](https://github.com/exceljs/exceljs) 4.4.0, used to make and read `.xlsx`). No build step.
+- Plain static site: `index.html` (what's on screen), `app.js` (all the code), `style.css` (the look) and `exceljs.bare.min.js` ([ExcelJS](https://github.com/exceljs/exceljs) 4.4.0, used to make and read `.xlsx`). No build step.
 - The AI models are listed in `PROVIDERS` near the top of the script (`MODEL` is the Anthropic default). If a model is retired, change it there.
-- Each change to `index.html` is released with `python3 tools/release.py`, which bumps the version and writes the changelog entry (see `CLAUDE.md`).
+- Each change to `index.html`, `app.js` or `style.css` is released with `python3 tools/release.py`, which bumps the version and writes the changelog entry (see `CLAUDE.md`).
 - `python3 tests/check.py` is the auto check. GitHub runs it after every push, along with the other tests, including `tests/browser.test.js` in Chrome, Firefox and Safari's engine.
 - Every push to `main` publishes automatically after about a minute.
 - [developer/HOW_TO_BE_LAZY_WITH_CLAUDE.md](How-to-be-lazy-with-Claude): a copyable guide to getting Claude to do almost everything when you make an app on GitHub, including the manual setup steps, costs and Free vs Pro.

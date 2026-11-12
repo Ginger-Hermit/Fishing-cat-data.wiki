@@ -5,3 +5,4 @@
 - [Developers](Developers)
 - [Status](Status)
 - [Changelog](Changelog)
+- [Bug log](Bug-log)
