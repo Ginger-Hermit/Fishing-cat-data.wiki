@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026 · Changed:** Each file box now has a Clear button, so you can take a picked sheet or photo back out.
 - **12 Nov 2026:** Gaps between the bars are the same and the empty message areas no longer leave a big gap.
 - **12 Nov 2026:** When you pick a photo or sheet to post, the page says File selected.
-- **12 Nov 2026:** The Discord picture matches your mockup; you can post a saved sheet and photo with no AI; the add-pictures part collapses.
 
 Every change is in the [Changelog](Changelog).
 
