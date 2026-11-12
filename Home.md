@@ -45,9 +45,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Clan sheet tab is now called Roblox clans.
 - **12 Nov 2026:** The Log now shows what is slow.
 - **12 Nov 2026:** Closed holes found in a break test.
-- **12 Nov 2026:** The privacy note no longer names the web host.
 
 Every change is in the [Changelog](Changelog).
 
