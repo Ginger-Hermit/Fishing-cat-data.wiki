@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Discord post and Copy message now say what changed: total change, who went up or down, top 5 gains, drops, new and missing members.
 - **12 Nov 2026:** The Discord link box moved from Settings to the Roblox clan sheet and Bills tabs.
 - **12 Nov 2026:** If the AI misreads g as q (or 0/o, 1/i/l), the player is matched to their old row instead of showing up twice.
-- **12 Nov 2026:** The AI is now allowed to recognise the Roblox game from how the screen looks, so the sheet says the real game name instead of Game.
 
 Every change is in the [Changelog](Changelog).
 
