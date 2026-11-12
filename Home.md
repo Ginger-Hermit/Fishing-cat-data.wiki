@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Posting to Discord now lives in its own Discord tab, so the sheet tabs are less crowded.
 - **12 Nov 2026:** Took out the two headings added last update; they ended up in the wrong place.
 - **12 Nov 2026:** The Discord box and the Log now sit under their own small headings, split from the sheet area.
-- **12 Nov 2026:** Each file box now has a Clear button, so you can take a picked sheet or photo back out.
 
 Every change is in the [Changelog](Changelog).
 
