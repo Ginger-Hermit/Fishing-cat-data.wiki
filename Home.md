@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** New people can see what a Discord webhook is and how to get one. A wrong link now says to copy it again.
 - **12 Nov 2026:** The Discord ping picker now has a name screen readers can say.
 - **12 Nov 2026:** A booby-trapped Excel file is refused instead of freezing the page; the update check gives up after 15 seconds.
-- **12 Nov 2026:** A slow upload no longer posts twice, a busy Discord gets one more try, and grey help text is easier to read.
 
 Every change is in the [Changelog](Changelog).
 
