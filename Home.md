@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The written breakdown in the Discord post now uses short bullet points under each tab name.
 - **12 Nov 2026:** The Discord message now reads the whole Excel file and explains Clan Members, Leaderboard and Points history in plain sentences.
 - **12 Nov 2026:** The Discord message now shows average points, up, down, same and new counts, top gains, biggest drops and new members.
-- **12 Nov 2026:** The Discord message has a heading and bold numbers, and My own files now respects the Attach the Excel file tick, so you can post just the picture.
 
 Every change is in the [Changelog](Changelog).
 
