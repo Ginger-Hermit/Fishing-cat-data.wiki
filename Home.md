@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Bill reads to Google Gemini now have a size cap and ask for JSON only, so a stuck reply can't run for minutes.
 - **12 Nov 2026:** The Log now catches and shows page errors, blocked requests, failed loads and browser warnings, with errors in red.
 - **12 Nov 2026:** The Log now looks like a live console: dark, easy-to-read text that scrolls to the newest line.
-- **12 Nov 2026:** The Log and bug report now record timings, sizes, AI token counts and error details so slow or failed runs can be diagnosed.
 
 Every change is in the [Changelog](Changelog).
 
