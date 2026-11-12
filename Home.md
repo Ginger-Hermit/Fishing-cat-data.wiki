@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The page warns that ad blockers can stop Discord posts.
 - **12 Nov 2026:** The Log and bug report now show what happened with Discord.
 - **12 Nov 2026:** If Discord can't be reached, the page says so in plain words.
-- **12 Nov 2026:** Post to Discord now also sends a picture of the table, with your header artwork on top.
 
 Every change is in the [Changelog](Changelog).
 
