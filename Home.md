@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Bills now has Post to Discord too, on tap only. It sends a short summary and the sheet.
 - **12 Nov 2026:** Post to Discord now shows on every clan sheet. With no saved link it asks you to paste one.
 - **12 Nov 2026:** The Discord link is forgotten when you close the page unless you tick Remember my link. A Forget button clears it.
-- **12 Nov 2026:** After a backup model answers, the next steps start on it for 10 minutes instead of waiting on the busy one again.
 
 Every change is in the [Changelog](Changelog).
 
