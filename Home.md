@@ -39,9 +39,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The bug report no longer includes your time zone. Its date is shown in UTC.
 - **12 Nov 2026:** The smallest Gemini model now only does the quick layout step. Reading the member list and bills never use it, so lists are not left half empty.
 - **12 Nov 2026:** Bills now has Post to Discord too, on tap only. It sends a short summary and the sheet.
-- **12 Nov 2026:** Post to Discord now shows on every clan sheet. With no saved link it asks you to paste one.
 
 Every change is in the [Changelog](Changelog).
 
