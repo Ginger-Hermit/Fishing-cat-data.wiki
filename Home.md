@@ -15,14 +15,6 @@ Turn Roblox clan screenshots or video, and photos of household bills, into Excel
 ## What it looks like
 Sample data, not real people.
 
-![The home page on a phone](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/home.png)
-
-![Check your list: fix any cell before you download](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/clan-table.png)
-
-![The Excel file you get](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/clan-excel.png)
-
-![Bills: check your charges](https://raw.githubusercontent.com/Ginger-Hermit/Fishing-cat-data/main/images/bills-table.png)
-
 ## How it works
 1. You add pictures, or a short video of you scrolling the list.
 2. The AI works out the game and clan, then reads the names and points.
@@ -52,9 +44,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Stay safe now says plainly what happens to your pictures and key, and the Bills tab has a Test button like the clan tab.
 - **12 Nov 2026:** The Home page no longer repeats the footer, the section arrows match the page and the tab row stays on one line.
 - **12 Nov 2026:** The bills sheet shows fewer columns and plainer words, and the numbered steps on Home no longer break into columns.
-- **12 Nov 2026:** The Home page now uses the theme colour for headings, steps and the safety box.
 
 Every change is in the [Changelog](Changelog).
 
