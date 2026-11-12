@@ -1,6 +1,6 @@
 # Features
 
-- Screenshots (PNG, JPEG, WebP) or video (MP4, MOV, WEBM). From a video the page keeps the pictures that changed (up to 24), right in your browser.
+- Screenshots (PNG, JPEG, WebP) or video (MP4, MOV, WEBM). From a video the page looks about 4 times a second and keeps the pictures where the list moved (up to 24), right in your browser.
 - Remembers your last sheet on this device so you don't have to pick it again (names and points only). Tap **Remove** to forget it.
 - Themes (Auto, Light, Dark, Ocean, Forest, Berry) and **Large text**, in the **Settings** tab.
 - A GitHub link on the Home tab, where this guide lives.
