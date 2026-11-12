@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** Picking a video you already turned into a sheet shows 'Already used' with the date.
 - **12 Nov 2026:** With ?dev, a line at the top shows this page's version, the live version, and a countdown to the next check.
 - **12 Nov 2026:** Add ?dev to the address to see each still sent to the AI and its raw reply.
-- **12 Nov 2026:** Test read on a video now reads every still, not just the first, so scrolled members are not lost.
 
 Every change is in the [Changelog](Changelog).
 
