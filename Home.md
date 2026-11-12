@@ -52,9 +52,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - OpenAI. The live security header (`_headers`). "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The two history tabs now look like the main sheet and explain themselves at the top.
 - **12 Nov 2026:** The clan sheet opens on Clan Members again, and history now starts from your earlier sheet.
 - **12 Nov 2026:** The clan sheet now keeps history instead of only showing the last change.
-- **12 Nov 2026:** The first step no longer holds up the run.
 
 Every change is in the [Changelog](Changelog).
 
