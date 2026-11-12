@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** If an earlier sheet had an impossible name (like dots), the new correct spelling is kept and its history moves over.
 - **12 Nov 2026:** Versions are now simple numbers like 1.1.1 instead of date and letters.
 - **12 Nov 2026:** The developer bar at the top is easier to read and shows more.
-- **12 Nov 2026:** The developer line at the top is easier to read, with a Get button when a new version is live.
 
 Every change is in the [Changelog](Changelog).
 
