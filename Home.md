@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** A name like @everyone in a sheet can no longer ping your whole Discord server.
 - **12 Nov 2026:** Removed the Forget link button; the tick now says Save my link on this device and unticking deletes it.
 - **12 Nov 2026:** Discord tab has bigger buttons and choices, Choose files and Choose picture buttons, and Clear, Remove and Forget link show when there is something to clear.
-- **12 Nov 2026:** The Log and Copy bug report box now also shows at the bottom of the Discord tab.
 
 Every change is in the [Changelog](Changelog).
 
