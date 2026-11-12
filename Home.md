@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **12 Nov 2026:** The Discord message now shows average points, up, down, same and new counts, top gains, biggest drops and new members.
 - **12 Nov 2026:** The Discord message has a heading and bold numbers, and My own files now respects the Attach the Excel file tick, so you can post just the picture.
 - **12 Nov 2026:** A name like @everyone in a sheet can no longer ping your whole Discord server.
-- **12 Nov 2026:** Removed the Forget link button; the tick now says Save my link on this device and unticking deletes it.
 
 Every change is in the [Changelog](Changelog).
 
