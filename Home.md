@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** The example post picture on the Discord tab now shows instead of a broken picture.
 - **13 Nov 2026:** A Share button next to Post to Discord opens your phone's share menu with the post picture. On a PC it saves the picture.
 - **13 Nov 2026:** Settings shows a small example of how your Discord post picture looks, with your header picture on top.
-- **13 Nov 2026:** Stay safe is a short list with small folds for details
 
 Every change is in the [Changelog](Changelog).
 
