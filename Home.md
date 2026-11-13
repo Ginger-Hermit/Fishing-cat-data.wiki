@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Settings shows a small example of how your Discord post picture looks, with your header picture on top.
 - **13 Nov 2026:** Stay safe is a short list with small folds for details
 - **13 Nov 2026:** Settings, Look: pick a button colour
-- **13 Nov 2026:** No More options fold; picture and ping sit above Post; shorter text
 
 Every change is in the [Changelog](Changelog).
 
