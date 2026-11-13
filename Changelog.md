@@ -2,6 +2,52 @@
 
 Newest first. The page itself shows only the newest 5. · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
 
+## Shorter Stay safe
+
+13 Nov 2026 (01:12 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8a8957f)
+
+Stay safe is a short list with small folds for details
+
+> [!NOTE]
+> **What you'll see:** Stay safe
+
+- Five-line summary, details in five small folds, about half the words
+
+## Button colour
+
+13 Nov 2026 (01:10 UTC) · New · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/7998e76)
+
+Settings, Look: pick a button colour
+
+> [!TIP]
+> **What you'll see:** Settings, Look
+
+- Six button colours, all readable in light and dark
+
+## Simpler Discord tab
+
+13 Nov 2026 (01:08 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/07922d4)
+
+No More options fold; picture and ping sit above Post; shorter text
+
+> [!NOTE]
+> **What you'll see:** Discord tab
+
+- More options removed, its items shown directly above Post
+- Ad blocker tip only in the error message
+- Shorter file and bug report notes
+
+## Model names link
+
+13 Nov 2026 (01:05 UTC) · New · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/92805c9)
+
+Settings links to the AI company's list of model names
+
+> [!TIP]
+> **What you'll see:** Settings, AI model (advanced)
+
+- Link to the model list of the company you picked
+
 ## Tidier tabs
 
 13 Nov 2026 (00:59 UTC) · Changed · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/468d510)

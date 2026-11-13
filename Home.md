@@ -30,7 +30,7 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 ## Where things stand
 **Next**
 - **Bills slow on Gemini = Google overload** (12 Nov: 503 "high demand" after 54s on gemini-3.8-flash). Built: 3 tries, and the 2nd and 3rd switch to gemini-3.7-flash then gemini-3.5-flash-lite (a missing backup model, 404, also moves on to the next). Not tested with real Gemini. If it still fails often, consider making 3.7 the default.
-- **Post to Discord: built 12 Nov (clan and Bills); tab simplified 13 Nov (link first, header picture and ping under More options, help links to Discord's guide).** Link box sits on both tabs (not saved unless "Remember my link"; never in Log or bug report; only `discord.com/api/webhooks/...`). Clan message has a detailed what-changed summary; no AI. Not tested with a real Discord channel. **Table picture built 12 Nov:** canvas picture (no AI) posted with the message and .xlsx; header artwork picked once in Settings, kept in the browser only. Clan: #, Username, Role, Points, Change with gold/silver/bronze; Bills: simple charges table. Looked at in headless Chrome only; not tested with a real Discord channel or a real poster.
+- **Post to Discord: built 12 Nov (clan and Bills); tab simplified 13 Nov (link first, header picture and ping shown before Post (no More options), help links to Discord's guide).** Link box sits on both tabs (not saved unless "Remember my link"; never in Log or bug report; only `discord.com/api/webhooks/...`). Clan message has a detailed what-changed summary; no AI. Not tested with a real Discord channel. **Table picture built 12 Nov:** canvas picture (no AI) posted with the message and .xlsx; header artwork picked once in Settings, kept in the browser only. Clan: #, Username, Role, Points, Change with gold/silver/bronze; Bills: simple charges table. Looked at in headless Chrome only; not tested with a real Discord channel or a real poster.
 - **Fix first:** nothing from the 12 Nov break report (items 1 to 5 fixed). `tests/check.py` now scans for risky code patterns on every push.
 - **Later:** break-test round 2 is planned in `developer/BREAK_TEST_PLAN.md` (security first, then bad input). Not started.
 - Offered, not approved: one AI request per clan run (saves ~20s on Gemini); PDF-bill and compare-with-last-bill ideas; preview tabs for Leaderboard and Points history.
@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
-- **13 Nov 2026:** Small layout fixes: arrows match, more space, no repeated Bills line
-- **13 Nov 2026:** Attach box now really starts unticked; No picture saved is grey · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
-- **13 Nov 2026:** Excel attach box sits above Post and starts unticked; clearer help text; More options has an arrow · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
+- **13 Nov 2026:** Stay safe is a short list with small folds for details
+- **13 Nov 2026:** Settings, Look: pick a button colour
+- **13 Nov 2026:** No More options fold; picture and ping sit above Post; shorter text
 
 Every change is in the [Changelog](Changelog).
 
