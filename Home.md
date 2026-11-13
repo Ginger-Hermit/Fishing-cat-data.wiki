@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** If the earlier sheet is for a different clan, the page says so and leaves it out, so histories don't mix.
 - **13 Nov 2026:** Posting a sheet to Discord shows the Points history part again.
 - **13 Nov 2026:** The Discord message looks like it did before 1.1.52.
-- **13 Nov 2026:** Tapped sample pictures no longer fill the whole screen
 
 Every change is in the [Changelog](Changelog).
 
