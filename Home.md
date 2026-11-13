@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** You can keep the log always visible
 - **13 Nov 2026:** Less clutter: the log stays hidden until there is an error
 - **13 Nov 2026:** Reusing a video no longer looks like an error
-- **13 Nov 2026:** Key help link for every AI company, shorter safety text, picture count in plain words
 
 Every change is in the [Changelog](Changelog).
 
