@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** The No change names in the Discord post are yellow again (on PC; phones show no colour).
 - **13 Nov 2026:** The colour guide in the Discord post is a short bullet list.
 - **13 Nov 2026:** The how-to-read line is now a colour guide: green, red, yellow.
-- **13 Nov 2026:** The Discord post ends with a small line explaining Went up, No change, New and Points history.
 
 Every change is in the [Changelog](Changelog).
 
