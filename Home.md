@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** The Discord post lists who had no change as bullet points.
 - **13 Nov 2026:** The earlier-sheet tips sit in a yellow box so they stand out.
 - **13 Nov 2026:** Three short tips under the earlier-sheet box so the history doesn't get mixed up.
-- **13 Nov 2026:** If the earlier sheet is for a different clan, the page says so and leaves it out, so histories don't mix.
 
 Every change is in the [Changelog](Changelog).
 
