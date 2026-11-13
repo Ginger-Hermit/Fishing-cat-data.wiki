@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Discord tab shows what the post will look like, and can add a Google Sheets or OneDrive link
 - **13 Nov 2026:** Home shows the sample sheet straight away; buttons under the preview sit in an even grid
 - **13 Nov 2026:** You can drag an earlier sheet onto the Last sheet box; the screenshot box says it takes videos
-- **13 Nov 2026:** Grey text and switched-off buttons are darker and clearer
 
 Every change is in the [Changelog](Changelog).
 
