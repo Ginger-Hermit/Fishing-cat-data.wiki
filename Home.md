@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Small layout fixes: arrows match, more space, no repeated Bills line
 - **13 Nov 2026:** Attach box now really starts unticked; No picture saved is grey · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
 - **13 Nov 2026:** Excel attach box sits above Post and starts unticked; clearer help text; More options has an arrow · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
-- **13 Nov 2026:**  · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
 
 Every change is in the [Changelog](Changelog).
 
