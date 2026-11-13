@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Settings has no boxes, just clear sections
 - **13 Nov 2026:** Samples now show every Excel tab exactly
 - **13 Nov 2026:** Discord tab is easier to follow
-- **13 Nov 2026:** Sample sheets are bigger and simpler
 
 Every change is in the [Changelog](Changelog).
 
