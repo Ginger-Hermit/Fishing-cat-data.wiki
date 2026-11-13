@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Settings has an Easier reading option with wider spacing, a Don't save anything switch for shared computers, and a choice of how long a saved key or Discord link is kept. New free checks test the keyboard and the privacy switches.
 - **13 Nov 2026:** Home now has a short directory of pages, each with its own colour on the tab and side bars. The clan tab has fewer notes and bigger tick boxes, and the tabs no longer get cut off.
 - **13 Nov 2026:** Sheet names use normal time, like 'Loki - 13 Nov 2026 2.05pm.xlsx'.
-- **13 Nov 2026:** Clan sheets now include the time, like 'Loki - 13 Nov 2026 14.05.xlsx'.
 
 Every change is in the [Changelog](Changelog).
 
