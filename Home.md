@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Clan posts can end with a link to this website; tick box to turn it off
 - **13 Nov 2026:** Sheet links with odd symbols are refused; ping help is a bullet list
 - **13 Nov 2026:** Discord tab shows what the post will look like, and can add a Google Sheets or OneDrive link
-- **13 Nov 2026:** Home shows the sample sheet straight away; buttons under the preview sit in an even grid
 
 Every change is in the [Changelog](Changelog).
 
