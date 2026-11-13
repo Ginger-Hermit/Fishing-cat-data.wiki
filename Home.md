@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** In Discord, the No change list is now plain white so it is easy to read.
 - **13 Nov 2026:** In Discord, the No change list is now bright cyan instead of dark blue.
 - **13 Nov 2026:** The colour guide says blue shows on PC only.
-- **13 Nov 2026:** No change names in the Discord post are blue (easier to read than yellow).
 
 Every change is in the [Changelog](Changelog).
 
