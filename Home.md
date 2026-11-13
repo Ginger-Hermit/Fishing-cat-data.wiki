@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** The steps for getting a Discord link are now a bullet list.
 - **13 Nov 2026:** Post to Discord under a sheet now takes you to the Discord tab with that sheet picked.
 - **13 Nov 2026:** Sample pictures now zoom on the page with a Close button instead of opening a new tab.
-- **13 Nov 2026:** A sheet made earlier today was saved with only some players, so the next run showed most people as new.
 
 Every change is in the [Changelog](Changelog).
 
