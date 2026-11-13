@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Grey text and switched-off buttons are darker and clearer
 - **13 Nov 2026:** Steps have round number badges, key shows saved, More lists what is inside
 - **13 Nov 2026:** You can keep the log always visible
-- **13 Nov 2026:** Less clutter: the log stays hidden until there is an error
 
 Every change is in the [Changelog](Changelog).
 
