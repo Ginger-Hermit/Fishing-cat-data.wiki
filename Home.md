@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** The Discord post lists each role on its own line, fewest first.
 - **13 Nov 2026:** The Discord post shows Points history in a coloured box.
 - **13 Nov 2026:** The Discord post says No change means same points as last time.
-- **13 Nov 2026:** The Discord post shows who had no change in a yellow-text box.
 
 Every change is in the [Changelog](Changelog).
 
