@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** After the Friday reset, Change no longer shows everyone dropping: last week's points count as 0. Empty boxes show a dash.
 - **13 Nov 2026:** The clan sheet now has a Top 10 tab (this month and each week), a simpler Points history (one row per player) and one Help tab with the maths step by step. Settings has a Points reset day (Friday).
 - **13 Nov 2026:** The example post picture on the Discord tab now shows instead of a broken picture.
-- **13 Nov 2026:** A Share button next to Post to Discord opens your phone's share menu with the post picture. On a PC it saves the picture.
 
 Every change is in the [Changelog](Changelog).
 
