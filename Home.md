@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Tapped sample pictures no longer fill the whole screen
 - **13 Nov 2026:** The 'No link?' steps are easier to follow
 - **13 Nov 2026:** Clan post is easier to read
-- **13 Nov 2026:** Links show as short words; website link can be switched off
 
 Every change is in the [Changelog](Changelog).
 
