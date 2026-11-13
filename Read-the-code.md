@@ -67,3 +67,5 @@ Result: `Roblox - Gym League - Loki`. That's the Excel file name.
 Paste the lines into any AI chat and ask: "what does this do, in plain words?"
 
 Reading a commit on GitHub: **green = added, red = removed.**
+
+</details>
