@@ -40,9 +40,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** Clan sheets now include the time, like 'Loki - 13 Nov 2026 14.05.xlsx'.
 - **13 Nov 2026:** Clan sheets now download as, for example, 'Loki - 13 Nov 2026.xlsx'.
 - **12 Nov 2026:** Tap the developer bar to fold it down to one line.
-- **12 Nov 2026:** The developer bar is flatter and takes less space.
 
 Every change is in the [Changelog](Changelog).
 
