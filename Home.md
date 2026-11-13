@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** A sheet made earlier today was saved with only some players, so the next run showed most people as new.
 - **13 Nov 2026:** Tap a sample sheet picture to open it full size.
 - **13 Nov 2026:** The Last sheet box lists the clan, when it was made, members, points and top player, and warns when changes count from an earlier day.
-- **13 Nov 2026:** Settings has no boxes, just clear sections
 
 Every change is in the [Changelog](Changelog).
 
