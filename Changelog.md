@@ -2,7 +2,18 @@
 
 Newest first. The page itself shows only the newest 5.
 
-## Sheet link always posts
+## Compare with the last sheet [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/fa47d39af64eb84bf376711e9fbe4577091739b9)
+
+13 Nov 2026 (06:45 UTC) · Changed
+
+A second run on the same day now compares with the sheet you just made, not yesterday's.
+
+> [!NOTE]
+> **What you'll see:** Clan, Change column
+
+- Same-day runs compare with the last sheet
+
+## Sheet link always posts [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/61e583b1e000e412f69a9f6208f1bc90afafd9af)
 
 13 Nov 2026 (06:44 UTC) · Changed
 

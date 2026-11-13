@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **13 Nov 2026:** A second run on the same day now compares with the sheet you just made, not yesterday's.
 - **13 Nov 2026:** Your Google Sheet link was cut off the end of long Discord messages. It now sits near the top.
 - **13 Nov 2026:** Discord message lists up to 30 names per group, not 10.
-- **13 Nov 2026:** The steps for getting a Discord link are now a bullet list.
 
 Every change is in the [Changelog](Changelog).
 
