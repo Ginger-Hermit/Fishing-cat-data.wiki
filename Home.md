@@ -41,9 +41,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
-- **13 Nov 2026:** Settings has an Easier reading option with wider spacing, a Don't save anything switch for shared computers, and a choice of how long a saved key or Discord link is kept. New free checks test the keyboard and the privacy switches.
-- **13 Nov 2026:** Home now has a short directory of pages, each with its own colour on the tab and side bars. The clan tab has fewer notes and bigger tick boxes, and the tabs no longer get cut off.
-- **13 Nov 2026:** Sheet names use normal time, like 'Loki - 13 Nov 2026 2.05pm.xlsx'.
+- **13 Nov 2026:** Attach box now really starts unticked; No picture saved is grey · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
+- **13 Nov 2026:** Excel attach box sits above Post and starts unticked; clearer help text; More options has an arrow · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
+- **13 Nov 2026:**  · [code](https://github.com/Ginger-Hermit/Fishing-cat-data/commit/8f7d0eb)
 
 Every change is in the [Changelog](Changelog).
 
