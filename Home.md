@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.89] - 2026-11-14:** **Discord look for the preview** · The post preview looks like a Discord message: name, APP tag, time, code boxes.
 - **[1.1.88] - 2026-11-14:** **Preview before posting a saved sheet** · Picking a saved sheet or picture to post now shows the message and table picture first, with Discord's colours.
 - **[1.1.87] - 2026-11-14:** **Discord clan total fixed** · Season points were added to the clan total in the Discord message.
-- **[1.1.86] - 2026-11-14:** **Season points and clan rank in Points history** · Points history has two coloured rows under Clan total: the clan's season points and rank for each run.
 
 Every change is in the [Changelog](Changelog).
 
