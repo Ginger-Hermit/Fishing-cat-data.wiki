@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.98] - 2026-11-14:** **Busy model swap on rows step** · When Google is busy on the rows step, retries now switch between backup and main model instead of repeating the same one
 - **[1.1.97] - 2026-11-14:** **Stalled backup model** · If the backup model stalls on the rows step, the page now goes back to the main model after 75 seconds instead of waiting 3 minutes
 - **[1.1.96] - 2026-11-14:** **Nicer link prompt** · Opening another website now asks with a page-style box instead of the browser's grey one
-- **[1.1.95] - 2026-11-14:** **No false drops after the weekly reset** · Making a sheet twice right after the weekly reset no longer compares with last week's points.
 
 Every change is in the [Changelog](Changelog).
 
