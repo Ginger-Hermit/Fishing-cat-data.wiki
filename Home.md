@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.93] - 2026-11-14:** **Sheet made twice compares with the day before** · A sheet made twice from the same screenshots showed no changes; now it compares with the day before, like the Discord post.
 - **[1.1.92] - 2026-11-14:** **Discord compares with the day before** · Posting a sheet made twice from the same screenshots showed no change; now it compares with the day before.
 - **[1.1.91] - 2026-11-14:** **Season line when posting a saved sheet** · Posting a saved sheet left out the season points and rank line on the picture.
-- **[1.1.90] - 2026-11-14:** **Preview small text and links** · The post preview showed Discord's raw small-text and link codes.
 
 Every change is in the [Changelog](Changelog).
 
