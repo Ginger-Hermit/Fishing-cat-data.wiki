@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.91] - 2026-11-14:** **Season line when posting a saved sheet** · Posting a saved sheet left out the season points and rank line on the picture.
 - **[1.1.90] - 2026-11-14:** **Preview small text and links** · The post preview showed Discord's raw small-text and link codes.
 - **[1.1.89] - 2026-11-14:** **Discord look for the preview** · The post preview looks like a Discord message: name, APP tag, time, code boxes.
-- **[1.1.88] - 2026-11-14:** **Preview before posting a saved sheet** · Picking a saved sheet or picture to post now shows the message and table picture first, with Discord's colours.
 
 Every change is in the [Changelog](Changelog).
 
