@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.102] - 2026-11-14:** **Shorter Discord breakdown** · The Discord breakdown no longer lists everyone who went up or stayed the same, because the table picture already shows it
 - **[1.1.101] - 2026-11-14:** **Clearer Discord warning** · The Discord tab now says what to do when no clan sheet was made since the page loaded
 - **[1.1.100] - 2026-11-14:** **Removed Mistral** · Mistral is gone again because its free plan gives no key
-- **[1.1.99] - 2026-11-14:** **Mistral as a second free AI** · You can now pick Mistral in Settings, a second free AI for reading pictures
 
 Every change is in the [Changelog](Changelog).
 
