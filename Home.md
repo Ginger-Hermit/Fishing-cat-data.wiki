@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.95] - 2026-11-14:** **No false drops after the weekly reset** · Making a sheet twice right after the weekly reset no longer compares with last week's points.
 - **[1.1.94] - 2026-11-14:** **Name after the clan** · New optional box sets the words after the clan name in the Discord post and sheet, e.g. Loki · Gym League.
 - **[1.1.93] - 2026-11-14:** **Sheet made twice compares with the day before** · A sheet made twice from the same screenshots showed no changes; now it compares with the day before, like the Discord post.
-- **[1.1.92] - 2026-11-14:** **Discord compares with the day before** · Posting a sheet made twice from the same screenshots showed no change; now it compares with the day before.
 
 Every change is in the [Changelog](Changelog).
 
