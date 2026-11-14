@@ -49,7 +49,6 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 ## Latest changes
 - **14 Nov 2026:** Only Google Gemini and Anthropic are offered now
 - **14 Nov 2026:** Big bills read with Claude no longer lose their last charges
-- **13 Nov 2026:** Discord tab: pick a colour for names that didn't change (PC only).
 
 Every change is in the [Changelog](Changelog).
 
