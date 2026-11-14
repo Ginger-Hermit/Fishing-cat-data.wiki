@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.100] - 2026-11-14:** **Removed Mistral** · Mistral is gone again because its free plan gives no key
 - **[1.1.99] - 2026-11-14:** **Mistral as a second free AI** · You can now pick Mistral in Settings, a second free AI for reading pictures
 - **[1.1.98] - 2026-11-14:** **Busy model swap on rows step** · When Google is busy on the rows step, retries now switch between backup and main model instead of repeating the same one
-- **[1.1.97] - 2026-11-14:** **Stalled backup model** · If the backup model stalls on the rows step, the page now goes back to the main model after 75 seconds instead of waiting 3 minutes
 
 Every change is in the [Changelog](Changelog).
 
