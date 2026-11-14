@@ -43,14 +43,13 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - Offered, not approved: one AI request per clan run (saves ~20s on Gemini); PDF-bill and compare-with-last-bill ideas; preview tabs for Leaderboard and Points history.
 
 **Not tested yet**
-- OpenAI. (12 Nov: Ginger tested every tab on the live site with real AI.)
 - Real Excel by eye (new clan tabs, new Bills Summary): only LibreOffice.
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **14 Nov 2026:** Only Google Gemini and Anthropic are offered now
 - **14 Nov 2026:** Big bills read with Claude no longer lose their last charges
 - **13 Nov 2026:** Discord tab: pick a colour for names that didn't change (PC only).
-- **13 Nov 2026:** The Discord message no longer has a Left the clan line.
 
 Every change is in the [Changelog](Changelog).
 
