@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.81] - 2026-11-14:** **Default colour** · Discord colour choice White is now called Default, as it shows in Discord
 - **2026-11-14:** **Longer bills on Claude** · Big bills read with Claude no longer lose their last charges
 - **2026-11-14:** **OpenAI removed** · Only Google Gemini and Anthropic are offered now
-- **2026-11-14:** **Colours for Discord** · Discord tab: pick a colour for names that didn't change (PC only).
 
 Every change is in the [Changelog](Changelog).
 
