@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
-- **14 Nov 2026:** Only Google Gemini and Anthropic are offered now
-- **14 Nov 2026:** Big bills read with Claude no longer lose their last charges
-- **13 Nov 2026:** Discord tab: pick a colour for names that didn't change (PC only).
+- **2026-11-14:** Longer bills on Claude: Big bills read with Claude no longer lose their last charges
+- **2026-11-14:** OpenAI removed: Only Google Gemini and Anthropic are offered now
+- **2026-11-13:** Colours for Discord: Discord tab: pick a colour for names that didn't change (PC only).
 
 Every change is in the [Changelog](Changelog).
 
