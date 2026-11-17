@@ -39,7 +39,7 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - **Bills slow on Gemini = Google overload** (12 Nov: 503 "high demand" after 54s on gemini-3.8-flash). Built: 3 tries, and the 2nd and 3rd switch to gemini-3.7-flash then gemini-3.5-flash-lite (a missing backup model, 404, also moves on to the next). Not tested with real Gemini. If it still fails often, consider making 3.7 the default.
 - **Post to Discord: built 12 Nov (clan and Bills); tab simplified 13 Nov (link first, header picture and ping shown before Post (no More options), help links to Discord's guide).** Link box sits on both tabs (not saved unless "Remember my link"; never in Log or bug report; only `discord.com/api/webhooks/...`). Clan message has a detailed what-changed summary; no AI. **Table picture built 12 Nov:** canvas picture (no AI) posted with the message and .xlsx; header artwork picked once in Settings, kept in the browser only. Clan: #, Username, Role, Points, Change with gold/silver/bronze; Bills: simple charges table. Looked at in headless Chrome only. Ginger has posted to a real Discord channel several times (14 Nov).
 - **Fix first:** nothing from the 12 Nov break report (items 1 to 5 fixed). `tests/check.py` now scans for risky code patterns on every push.
-- **Break test:** 17 Nov one extra Discord batch (down, hangs, junk reply, broken header picture) in `tools/attack.py`, 55/55 pass; 2nd batch: 404, 401, 403, 413, slow reply. Ginger: no more break-test rounds.
+- **Break test:** 17 Nov one extra Discord batch (down, hangs, junk reply, broken header picture) in `tools/attack.py`, 67/67 pass; 2nd batch: 404, 401, 403, 413, slow reply; 3rd: header picture uploads. Ginger: no more break-test rounds.
 - Offered, not approved: one AI request per clan run (saves ~20s on Gemini); PDF-bill and compare-with-last-bill ideas; preview tabs for Leaderboard and Points history.
 
 **Not tested yet**
@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.109] - 2026-11-17:** **Very wide header picture fix** · A very wide, thin header picture now saves properly
 - **[1.1.108] - 2026-11-17:** **Simpler Privacy settings** · Saved list grouped, shorter wording, OpenAI removed from footer
 - **[1.1.107] - 2026-11-17:** **Simpler Look settings** · Easier reading is one tick box, Auto button colour, log switch moved to Updates
-- **[1.1.106] - 2026-11-17:** **GitHub link on own line** · Discord GitHub link now sits on its own line
 
 Every change is in the [Changelog](Changelog).
 
