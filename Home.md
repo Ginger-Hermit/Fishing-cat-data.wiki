@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.108] - 2026-11-17:** **Simpler Privacy settings** · Saved list grouped, shorter wording, OpenAI removed from footer
 - **[1.1.107] - 2026-11-17:** **Simpler Look settings** · Easier reading is one tick box, Auto button colour, log switch moved to Updates
 - **[1.1.106] - 2026-11-17:** **GitHub link on own line** · Discord GitHub link now sits on its own line
-- **[1.1.105] - 2026-11-17:** **GitHub link in Discord posts** · Discord posts now link to the code on GitHub
 
 Every change is in the [Changelog](Changelog).
 
