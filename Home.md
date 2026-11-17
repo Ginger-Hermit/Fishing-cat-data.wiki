@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.105] - 2026-11-17:** **GitHub link in Discord posts** · Discord posts now link to the code on GitHub
 - **[1.1.104] - 2026-11-15:** **Auto-refresh waits for your work** · The page no longer refreshes itself during a bills run or while a checked list is on screen.
 - **[1.1.103] - 2026-11-15:** **Fewer repeated notices** · Repeated safety and legal lines now appear once, so pages are shorter.
-- **[1.1.102] - 2026-11-14:** **Shorter Discord breakdown** · The Discord breakdown no longer lists everyone who went up or stayed the same, because the table picture already shows it
 
 Every change is in the [Changelog](Changelog).
 
