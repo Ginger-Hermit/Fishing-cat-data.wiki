@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.110] - 2026-11-18:** **Video types listed, MKV allowed** · Clan tab lists the video types and the picker now shows MKV files (OBS)
 - **[1.1.109] - 2026-11-17:** **Very wide header picture fix** · A very wide, thin header picture now saves properly
 - **[1.1.108] - 2026-11-17:** **Simpler Privacy settings** · Saved list grouped, shorter wording, OpenAI removed from footer
-- **[1.1.107] - 2026-11-17:** **Simpler Look settings** · Easier reading is one tick box, Auto button colour, log switch moved to Updates
 
 Every change is in the [Changelog](Changelog).
 
