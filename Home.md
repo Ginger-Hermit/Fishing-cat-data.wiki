@@ -47,9 +47,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.112] - 2026-11-18:** **Backup model notice** · A short message now says when the page switches to a backup Gemini model.
 - **[1.1.111] - 2026-11-18:** **Faster Gemini backup** · When Gemini is busy, the page now switches straight to the lite model instead of the slow 3.7 one.
 - **[1.1.110] - 2026-11-18:** **Video types listed, MKV allowed** · Clan tab lists the video types and the picker now shows MKV files (OBS)
-- **[1.1.109] - 2026-11-17:** **Very wide header picture fix** · A very wide, thin header picture now saves properly
 
 Every change is in the [Changelog](Changelog).
 
