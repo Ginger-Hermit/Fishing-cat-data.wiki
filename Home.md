@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.124] - 2026-11-19:** **Removed two small hints on Discord tab** · Two small grey lines on the Discord tab are gone.
 - **[1.1.123] - 2026-11-19:** **Shorter Stay safe intro** · The top of Stay safe is shorter and easier to read.
 - **[1.1.122] - 2026-11-19:** **More detail on Legal page** · The Legal page now says more about rights, the AI, and your pictures.
-- **[1.1.121] - 2026-11-19:** **Sign out button always shown** · Google box always has a Sign out button.
 
 Every change is in the [Changelog](Changelog).
 
