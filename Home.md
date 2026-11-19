@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.118] - 2026-11-19:** **Clearer Google sign-in error** · Sign-in error no longer mentions the client ID.
 - **[1.1.117] - 2026-11-19:** **Connect Google needs no client ID** · Connect Google now works for everyone: tap, pick your account, Allow.
 - **[1.1.116] - 2026-11-19:** **Settings sections fold** · Look, Updates, Clan sheet and Privacy in Settings now open and close like the rest.
-- **[1.1.115] - 2026-11-19:** **Connect Google sign-in** · Settings has a Developer card to sign in to Google (first step of the Google Sheet link)
 
 Every change is in the [Changelog](Changelog).
 
