@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.153] - 2026-11-19:** **Colour picker for Discord box** · Colours menu lets you pick gained, lost and biggest-jump colours
 - **[1.1.152] - 2026-11-19:** **Clearer What changed** · What changed is now short bullets, with an optional coloured box on PC
 - **[1.1.151] - 2026-11-19:** **Google Sheet made for you** · Connect Google, then Post makes your Google Sheet once and updates it each time; the link goes in the Discord post.
-- **[1.1.150] - 2026-11-19:** **Rename button for Discord channels** · Rename box only shows after you tap Rename
 
 Every change is in the [Changelog](Changelog).
 
