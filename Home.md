@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.132] - 2026-11-19:** **Connect Google on Discord tab** · You can connect Google right above Post, not only in Settings.
 - **[1.1.131] - 2026-11-19:** **Settings in one box** · Settings is one box with a short line under each heading.
 - **[1.1.130] - 2026-11-19:** **Switch sheets while zoomed** · Zoomed samples now have tabs, so you can see the next sheet without closing.
-- **[1.1.129] - 2026-11-19:** **Plainer clan and Bills tabs** · Clan and Bills steps are plain numbered sections with less text.
 
 Every change is in the [Changelog](Changelog).
 
