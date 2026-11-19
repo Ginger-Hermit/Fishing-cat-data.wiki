@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.135] - 2026-11-19:** **Clearer Home steps** · Home steps are shorter, and How to use it comes first.
 - **[1.1.134] - 2026-11-19:** **Home page links at the bottom** · The page buttons on Home now sit at the bottom, after the explanation.
 - **[1.1.133] - 2026-11-19:** **Calmer Home page** · Home is plainer: white buttons for each page, no coloured boxes.
-- **[1.1.132] - 2026-11-19:** **Connect Google on Discord tab** · You can connect Google right above Post, not only in Settings.
 
 Every change is in the [Changelog](Changelog).
 
