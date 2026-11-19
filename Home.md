@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.161] - 2026-11-19:** **Key cost note** · The AI key box says Anthropic keys cost money and a paid Google key works.
 - **[1.1.160] - 2026-11-19:** **Calmer Connect Google message** · The Connect Google text says the window may flash and close by itself.
 - **[1.1.159] - 2026-11-19:** **Google sheet link when posting your own file** · Posting your own Excel file now also makes the Google Sheet and adds its link.
-- **[1.1.158] - 2026-11-19:** **Preview shows the sheet link line** · The Discord preview shows a Full sheet line when Google is connected.
 
 Every change is in the [Changelog](Changelog).
 
