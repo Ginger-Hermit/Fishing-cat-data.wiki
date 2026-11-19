@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.146] - 2026-11-19:** **Rename Discord channels, tidier box** · Rename a saved channel; long link and Remember row hidden once a channel is saved
 - **[1.1.145] - 2026-11-19:** **Private channels note** · Discord steps say private channels work too
 - **[1.1.144] - 2026-11-19:** **Save several Discord channels** · Save more than one Discord channel and pick which one to post to
-- **[1.1.143] - 2026-11-19:** **Clearer Discord link steps** · Plainer steps for getting the Discord link, and a Change channel button
 
 Every change is in the [Changelog](Changelog).
 
