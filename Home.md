@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.138] - 2026-11-19:** **Simpler Home page** · Home is three plain steps, an example you can open, and one Links to all pages tab.
 - **[1.1.137] - 2026-11-19:** **Links header on Home** · The Home link list has a small header and arrows so they look tappable.
 - **[1.1.136] - 2026-11-19:** **Safety and privacy buttons on Home** · Home has Is it safe? and What's saved? buttons; the tips moved into How to use it.
-- **[1.1.135] - 2026-11-19:** **Clearer Home steps** · Home steps are shorter, and How to use it comes first.
 
 Every change is in the [Changelog](Changelog).
 
