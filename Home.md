@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.149] - 2026-11-19:** **Simpler Post to Discord** · What to send is a plain list; only sheets you made show; button names the channel
 - **[1.1.148] - 2026-11-19:** **Clearer own-files option** · Pick files link now reads Or send your own files
 - **[1.1.147] - 2026-11-19:** **Grey hint under Post buttons** · Small grey line says what Clan, Bills and Pick files post
-- **[1.1.146] - 2026-11-19:** **Rename Discord channels, tidier box** · Rename a saved channel; long link and Remember row hidden once a channel is saved
 
 Every change is in the [Changelog](Changelog).
 
