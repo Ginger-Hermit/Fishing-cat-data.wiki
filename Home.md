@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.159] - 2026-11-19:** **Google sheet link when posting your own file** · Posting your own Excel file now also makes the Google Sheet and adds its link.
 - **[1.1.158] - 2026-11-19:** **Preview shows the sheet link line** · The Discord preview shows a Full sheet line when Google is connected.
 - **[1.1.157] - 2026-11-19:** **Say when Google sheet link is skipped** · If Google isn't connected, the Discord post now says why there is no sheet link.
-- **[1.1.156] - 2026-11-19:** **Sheet link always added to clan post** · The Google Sheet link now goes in the clan Discord post even when the breakdown can't be built.
 
 Every change is in the [Changelog](Changelog).
 
