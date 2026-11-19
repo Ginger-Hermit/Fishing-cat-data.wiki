@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.166] - 2026-11-19:** **Author not responsible notes** · Discord tab and Stay safe say the author is not responsible for losses.
 - **[1.1.165] - 2026-11-19:** **Discord post note** · Under Post on the Discord tab: posts go straight to your channel, no AI or key.
 - **[1.1.164] - 2026-11-19:** **Privacy disclaimer** · The Privacy section says the author never receives your data or Google email.
-- **[1.1.163] - 2026-11-19:** **Discord tab says no AI key needed** · The Discord tab says posting uses no AI and costs nothing.
 
 Every change is in the [Changelog](Changelog).
 
