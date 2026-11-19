@@ -40,7 +40,7 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - **Post to Discord: built 12 Nov (clan and Bills); tab simplified 13 Nov (link first, header picture and ping shown before Post (no More options), help links to Discord's guide).** Link box sits on both tabs (not saved unless "Remember my link"; never in Log or bug report; only `discord.com/api/webhooks/...`). Clan message has a detailed what-changed summary; no AI. **Table picture built 12 Nov:** canvas picture (no AI) posted with the message and .xlsx; header artwork picked once in Settings, kept in the browser only. Clan: #, Username, Role, Points, Change with gold/silver/bronze; Bills: simple charges table. Looked at in headless Chrome only. Ginger has posted to a real Discord channel several times (14 Nov).
 - **Fix first:** nothing from the 12 Nov break report (items 1 to 5 fixed). `tests/check.py` now scans for risky code patterns on every push.
 - **Break test:** 17 Nov one extra Discord batch (down, hangs, junk reply, broken header picture) in `tools/attack.py`, 79/79 pass; 2nd batch: 404, 401, 403, 413, slow reply; 3rd: header picture uploads; 4th: odd links in the link box (ptb/canary/discordapp links refused on purpose). Ginger: no more break-test rounds.
-- **Google Sheet sync, approved 19 Nov, not built.** Settings > Developer > Connect Google. 3 batches: (1) sign-in, (2) make the sheet, then each read replaces it with the newest data incl. history (no earlier sheet upload or download; anything typed in the sheet is overwritten), (3) history tabs, sheet link in Discord post, typed Season points and Rank boxes. Ginger sets up Google once; give steps one at a time. Mockups were pictures only. One batch per chat. Gemini backup is now lite only (19 Nov, v1.1.112), not tried with real Gemini.
+- **Google Sheet sync, approved 19 Nov. Batch 1 (sign-in) built 19 Nov, v1.1.115, not tried with a real Google client ID yet; batches 2 and 3 not built.** Settings > Developer > Connect Google. 3 batches: (1) sign-in, (2) make the sheet, then each read replaces it with the newest data incl. history (no earlier sheet upload or download; anything typed in the sheet is overwritten), (3) history tabs, sheet link in Discord post, typed Season points and Rank boxes. Ginger sets up Google once; give steps one at a time. Mockups were pictures only. One batch per chat. Gemini backup is now lite only (19 Nov, v1.1.112), not tried with real Gemini.
 - Offered, not approved: one AI request per clan run (saves ~20s on Gemini); PDF-bill and compare-with-last-bill ideas; preview tabs for Leaderboard and Points history.
 
 **Not tested yet**
@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.115] - 2026-11-19:** **Connect Google sign-in** · Settings has a Developer card to sign in to Google (first step of the Google Sheet link)
 - **[1.1.114] - 2026-11-19:** **Left members dropped from history** · Players who left or were kicked no longer appear in the history tabs
 - **[1.1.113] - 2026-11-19:** **Points history folds old months** · Older months in Points history fold into a [+] group
-- **[1.1.112] - 2026-11-18:** **Backup model notice** · A short message now says when the page switches to a backup Gemini model.
 
 Every change is in the [Changelog](Changelog).
 
