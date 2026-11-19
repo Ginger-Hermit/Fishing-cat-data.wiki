@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.168] - 2026-11-19:** **Hobby site note** · Stay safe says this is a free hobby site.
 - **[1.1.167] - 2026-11-19:** **Do your own checks note** · Stay safe says Google, AI companies and Discord follow their own rules, so check them.
 - **[1.1.166] - 2026-11-19:** **Author not responsible notes** · Discord tab and Stay safe say the author is not responsible for losses.
-- **[1.1.165] - 2026-11-19:** **Discord post note** · Under Post on the Discord tab: posts go straight to your channel, no AI or key.
 
 Every change is in the [Changelog](Changelog).
 
