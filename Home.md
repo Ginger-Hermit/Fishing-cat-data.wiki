@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.155] - 2026-11-19:** **Google sign-in survives a refresh** · Refreshing the page no longer signs you out of Google (this tab only, until Google's hour is up).
 - **[1.1.154] - 2026-11-19:** **Google sheet link reaches Discord; easier reconnect** · The auto-made Google Sheet link now shows in the clan Discord post, and Reconnect remembers your Google account so it is one tap.
 - **[1.1.153] - 2026-11-19:** **Colour picker for Discord box** · Colours menu lets you pick gained, lost and biggest-jump colours
-- **[1.1.152] - 2026-11-19:** **Clearer What changed** · What changed is now short bullets, with an optional coloured box on PC
 
 Every change is in the [Changelog](Changelog).
 
