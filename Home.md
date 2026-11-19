@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.121] - 2026-11-19:** **Sign out button always shown** · Google box always has a Sign out button.
 - **[1.1.120] - 2026-11-19:** **Clearer Google sign-in note** · Google box now explains the unverified warning.
 - **[1.1.119] - 2026-11-19:** **Simpler Google sheet box** · Settings Google box is shorter and clearer.
-- **[1.1.118] - 2026-11-19:** **Clearer Google sign-in error** · Sign-in error no longer mentions the client ID.
 
 Every change is in the [Changelog](Changelog).
 
