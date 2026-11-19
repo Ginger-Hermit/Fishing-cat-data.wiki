@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.142] - 2026-11-19:** **New themes: Paper, Sage, Slate, Midnight** · Replaced Ocean, Forest and Berry with four themes that never change the text colour; theme picker is now a plain list.
 - **[1.1.141] - 2026-11-19:** **Left players stay 2 weeks** · Players who left stay greyed in Points history for 2 weeks, then drop off.
 - **[1.1.140] - 2026-11-19:** **Google only in Discord Extras** · Removed the duplicate Connect Google from Settings; it stays in Discord Extras.
-- **[1.1.139] - 2026-11-19:** **Plainer Discord tab** · The Discord tab looks calmer: one list, a Clan/Bills/Pick files bar, and Post stays greyed out until a link is pasted.
 
 Every change is in the [Changelog](Changelog).
 
