@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.116] - 2026-11-19:** **Settings sections fold** · Look, Updates, Clan sheet and Privacy in Settings now open and close like the rest.
 - **[1.1.115] - 2026-11-19:** **Connect Google sign-in** · Settings has a Developer card to sign in to Google (first step of the Google Sheet link)
 - **[1.1.114] - 2026-11-19:** **Left members dropped from history** · Players who left or were kicked no longer appear in the history tabs
-- **[1.1.113] - 2026-11-19:** **Points history folds old months** · Older months in Points history fold into a [+] group
 
 Every change is in the [Changelog](Changelog).
 
