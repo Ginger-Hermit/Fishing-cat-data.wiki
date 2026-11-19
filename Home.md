@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.170] - 2026-11-19:** **Clan position box** · Type your clan's position (like 12) on the Clan sheet tab; it goes in the sheet and Discord post
 - **[1.1.169] - 2026-11-19:** **Notes before you upload** · Clan and Bills tabs say pictures go to your AI company, hobby site, no guarantees.
 - **[1.1.168] - 2026-11-19:** **Hobby site note** · Stay safe says this is a free hobby site.
-- **[1.1.167] - 2026-11-19:** **Do your own checks note** · Stay safe says Google, AI companies and Discord follow their own rules, so check them.
 
 Every change is in the [Changelog](Changelog).
 
