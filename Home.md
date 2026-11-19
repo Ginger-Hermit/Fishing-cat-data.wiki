@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.128] - 2026-11-19:** **Simpler Discord tab** · The Discord tab is one card with 3 steps and Extras tucked away.
 - **[1.1.127] - 2026-11-19:** **Stay safe in one box** · Stay safe is one box with fuller wording, like Privacy.
 - **[1.1.126] - 2026-11-19:** **Simpler Privacy page** · Privacy points are shorter, with bold lead-ins, in one box.
-- **[1.1.125] - 2026-11-19:** **Simpler Discord hints** · Two confusing small lines are gone and the rest is easier to read.
 
 Every change is in the [Changelog](Changelog).
 
