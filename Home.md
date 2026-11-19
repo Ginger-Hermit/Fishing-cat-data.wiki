@@ -48,9 +48,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.130] - 2026-11-19:** **Switch sheets while zoomed** · Zoomed samples now have tabs, so you can see the next sheet without closing.
 - **[1.1.129] - 2026-11-19:** **Plainer clan and Bills tabs** · Clan and Bills steps are plain numbered sections with less text.
 - **[1.1.128] - 2026-11-19:** **Simpler Discord tab** · The Discord tab is one card with 3 steps and Extras tucked away.
-- **[1.1.127] - 2026-11-19:** **Stay safe in one box** · Stay safe is one box with fuller wording, like Privacy.
 
 Every change is in the [Changelog](Changelog).
 
