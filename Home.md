@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.172] - 2026-11-20:** **Name your ping role** · Give the role you ping a name (like Gym Bros); the Ping list shows it
 - **[1.1.171] - 2026-11-20:** **Wide numbers shrink to fit** · Long Change numbers in the Discord table picture shrink instead of showing ...
 - **[1.1.170] - 2026-11-19:** **Clan position box** · Type your clan's position (like 12) on the Clan sheet tab; it goes in the sheet and Discord post
-- **[1.1.169] - 2026-11-19:** **Notes before you upload** · Clan and Bills tabs say pictures go to your AI company, hobby site, no guarantees.
 
 Every change is in the [Changelog](Changelog).
 
