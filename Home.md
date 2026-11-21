@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.181] - 2026-11-21:** **One What changed box in Discord post** · What changed is one green and red box with the whole clan line, who went up, who went down and who is new.
+- **[1.1.180] - 2026-11-21:** **Green and red lists in Discord post** · What changed now shows Went up, Went down and New as green or red lists. The Colours setting is gone.
 - **[1.1.179] - 2026-11-21:** **Old Google link no longer blocks the sheet update** · A Google sheet link left in the link box no longer stops the sync. When connected, it is replaced by the synced sheet link.
-- **[1.1.178] - 2026-11-21:** **Points history change after reset** · After a points reset, the Change column in Points history shows this week's points instead of a drop from last season.
-- **[1.1.177] - 2026-11-21:** **Top 3 names plain** · New week top 3 names are plain white so they are easy to read; only the numbers keep your colour.
 
 Every change is in the [Changelog](Changelog).
 
