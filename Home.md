@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.188] - 2026-11-21:** **Depth Incremental K points** · Depth Incremental sheets show points like 1.03K
+- **[1.1.187] - 2026-11-21:** **Depth Incremental K points** · Depth Incremental sheets show points like 1.03K
 - **[1.1.186] - 2026-11-21:** **Depth Incremental role column** · Depth Incremental sheets always call the role column Role
-- **[1.1.185] - 2026-11-21:** **Game dropdown** · Pick Gym League or Depth Incremental on the Clan tab
-- **[1.1.184] - 2026-11-21:** **Season and rank in Discord history, Clan total change fix** · Discord history shows highest total, season, rank, best rank; Clan total Change no longer shows #VALUE!
 
 Every change is in the [Changelog](Changelog).
 
