@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.176] - 2026-11-21:** **New week line in Discord post** · When there is nothing to compare with (new week), the Discord post shows the clan total and a top 3 list, in your colours.
+- **[1.1.175] - 2026-11-21:** **New week line in Discord post** · When there is nothing to compare with (new week), the Discord post shows the clan total and a top 3 list.
 - **[1.1.174] - 2026-11-20:** **Reset time in Discord post** · The Discord post shows the next points reset in each reader's own time zone
-- **[1.1.173] - 2026-11-20:** **Reset time and photo time** · Clan changes use the time the video was filmed and a points reset time, so reads before the reset count as last week
-- **[1.1.172] - 2026-11-20:** **Name your ping role** · Give the role you ping a name (like Gym Bros); the Ping list shows it
 
 Every change is in the [Changelog](Changelog).
 
