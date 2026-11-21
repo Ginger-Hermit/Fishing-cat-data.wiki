@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.177] - 2026-11-21:** **Top 3 names plain** · New week top 3 names are plain white so they are easy to read; only the numbers keep your colour.
 - **[1.1.176] - 2026-11-21:** **New week line in Discord post** · When there is nothing to compare with (new week), the Discord post shows the clan total and a top 3 list, in your colours.
 - **[1.1.175] - 2026-11-21:** **New week line in Discord post** · When there is nothing to compare with (new week), the Discord post shows the clan total and a top 3 list.
-- **[1.1.174] - 2026-11-20:** **Reset time in Discord post** · The Discord post shows the next points reset in each reader's own time zone
 
 Every change is in the [Changelog](Changelog).
 
