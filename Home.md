@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.185] - 2026-11-21:** **Game dropdown** · Pick Gym League or Depth Incremental on the Clan tab
 - **[1.1.184] - 2026-11-21:** **Season and rank in Discord history, Clan total change fix** · Discord history shows highest total, season, rank, best rank; Clan total Change no longer shows #VALUE!
 - **[1.1.183] - 2026-11-21:** **Clearer Discord points text** · Discord message says Average and 'was 0' instead of repeating the same number
-- **[1.1.182] - 2026-11-21:** **Google sheet name follows the newest date** · The synced Google sheet is renamed with each update so its title shows the newest read.
 
 Every change is in the [Changelog](Changelog).
 
