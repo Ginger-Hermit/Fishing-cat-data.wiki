@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.189] - 2026-11-22:** **Role column heading** · The Role column no longer gets named after the points heading (like THIS WEEK).
 - **[1.1.188] - 2026-11-21:** **Depth Incremental K points** · Depth Incremental sheets show points like 1.03K
 - **[1.1.187] - 2026-11-21:** **Depth Incremental K points** · Depth Incremental sheets show points like 1.03K
-- **[1.1.186] - 2026-11-21:** **Depth Incremental role column** · Depth Incremental sheets always call the role column Role
 
 Every change is in the [Changelog](Changelog).
 
