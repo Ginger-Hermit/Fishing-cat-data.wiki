@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.194] - 2026-11-28:** **New season tick** · A New season tick under Last sheet starts Change from 0 and keeps history.
 - **[1.1.193] - 2026-11-28:** **New season detected** · If most points went down since the last sheet, Change starts from 0 and history is kept.
 - **[1.1.192] - 2026-11-28:** **Clan total change after reset** · Clan total Change no longer goes negative in a new points week.
-- **[1.1.191] - 2026-11-28:** **Keys kept 10 days** · Saved keys and links now last 10 days by default.
 
 Every change is in the [Changelog](Changelog).
 
