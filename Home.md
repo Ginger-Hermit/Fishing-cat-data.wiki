@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.196] - 2026-11-28:** **Easier to tap, clearer tick** · Small links and the tick next to AI key are easier to tap and read
 - **[1.1.195] - 2026-11-28:** **Name fix with similar names** · A misread name is fixed even when other members have similar names.
 - **[1.1.194] - 2026-11-28:** **New season tick** · A New season tick under Last sheet starts Change from 0 and keeps history.
-- **[1.1.193] - 2026-11-28:** **New season detected** · If most points went down since the last sheet, Change starts from 0 and history is kept.
 
 Every change is in the [Changelog](Changelog).
 
