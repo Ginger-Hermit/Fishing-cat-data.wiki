@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.192] - 2026-11-28:** **Clan total change after reset** · Clan total Change no longer goes negative in a new points week.
 - **[1.1.191] - 2026-11-28:** **Keys kept 10 days** · Saved keys and links now last 10 days by default.
 - **[1.1.190] - 2026-11-24:** **Catch badly misread names** · Names the AI misreads by several letters now match the earlier sheet.
-- **[1.1.189] - 2026-11-22:** **Role column heading** · The Role column no longer gets named after the points heading (like THIS WEEK).
 
 Every change is in the [Changelog](Changelog).
 
