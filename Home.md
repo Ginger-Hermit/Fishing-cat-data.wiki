@@ -49,9 +49,9 @@ A clan leader scrolls a member list and types the points into a sheet by hand. T
 - A real phone by eye. The live `_headers` security header. "Remember my key" beyond one sighting.
 
 ## Latest changes
+- **[1.1.199] - 2026-12-15:** **Shorter Tip tab** · The Tip tab is shorter so the tab bar fits on one row.
 - **[1.1.198] - 2026-12-15:** **Tip me tab** · A Tip me tab links to my Ko-fi page.
 - **[1.1.197] - 2026-11-28:** **Key link tap fix** · Get a free key link no longer overlaps its neighbours
-- **[1.1.196] - 2026-11-28:** **Easier to tap, clearer tick** · Small links and the tick next to AI key are easier to tap and read
 
 Every change is in the [Changelog](Changelog).
 
